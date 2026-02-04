@@ -1,0 +1,12 @@
+crewai
+crewai[tools,agentops]
+tavily-python
+scrapegraph-py
+langchain_community
+agentops
+pydantic
+pydantic-settings
+fastapi
+uvicorn
+motor
+python-dotenv
